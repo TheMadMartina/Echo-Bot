@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="author" content="Humayra Adiba">
+    <meta name="description" content="ChatGPT-like chatbot built using Gemini AI API for generating responses.">
+    <meta name="keywords" content="chatbot, AI, Gemini API, generative language, chatbot interface, artificial intelligence">
+    <meta property="og:title" content="ChatGPT-like Chatbot">
+    <meta property="og:description" content="Chatbot powered by Gemini AI for generating intelligent responses.">
+    <meta property="og:image" content="https://cdn.discordapp.com/attachments/1274971061062205452/1333795978234429604/4712035.png?ex=679a31cd&is=6798e04d&hm=0bdf4a5b2397f625f88ead5288fb7a216180b64ed97101f90503f201986e6e5e&"> 
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#007bff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ChatGPT-like Chatbot">
+    <meta name="twitter:description" content="Chatbot powered by Gemini AI for generating intelligent responses.">
+    <meta name="twitter:image" content="URL_to_image.jpg">
+    <meta name="twitter:url" content="https://www.yourwebsite.com/chatbot">
+    <link rel="shortcut icon" href="https://cdn.discordapp.com/attachments/1274971061062205452/1333795978234429604/4712035.png?ex=679a31cd&is=6798e04d&hm=0bdf4a5b2397f625f88ead5288fb7a216180b64ed97101f90503f201986e6e5e&" type="image/x-icon">
+    <title>EchoBot</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #7ba4de;
+      }
+      .chat-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        max-width: 800px;
+        margin: 20px auto;
+        border-radius: 8px;
+        background-color: #fff;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+      .chat-window {
+        padding: 22px;
+        max-height: 500px;
+        border:#8bc0b7 2px solid;
+        overflow-y: auto;
+      }
+      .message {
+        margin-bottom: 10px;
+        padding: 10px;
+        border-radius: 8px;
+      }
+      .user {
+        background-color: #007bff;
+        color: #fff;
+        align-self: flex-end;
+      }
+      .bot {
+        background-color: #e9ecef;
+        border: 1px solid #c58c8c;
+        align-self: flex-start;
+      }
+      .input-container {
+        display: flex;
+        padding: 10px;
+        background-color: #f8f9fa;
+        border-top: 1px solid #ddd;
+      }
+      input {
+        flex: 1;
+        padding: 10px;
+        font-size: 16px;
+        border: 1px solid #c58c8c;
+        border-radius: 4px;
+        outline: none;
+      }
+      button {
+        margin-left: 10px;
+        padding: 10px 15px;
+        font-size: 16px;
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      input:focus{
+        border: 1px solid #124d92;
+      }
+    </style>
+  </head>
+  <body>
+    
+    <div class="chat-container">
+      <div style="position: sticky; background-color:#c58c8c">
+        <h1 style="text-align: center;">EchoBot</h1>
+      </div>
+      <div id="chat-window" class="chat-window"></div>
+      <div class="input-container">
+        <input
+          id="user-input"
+          type="text"
+          placeholder="Ask me anything, whatever you want to know..."
+          autocomplete="off"
+        />
+        <button id="send">Send</button>
+      </div>
+    </div>
+    <footer style="text-align: center; margin-top: 20px">
+      <p>&copy; Humayra Adiba, 2025. <b>Sundarganj Girls' High School</b></p>
+      <small
+        ><b>Special note:</b> This is not like a high-performed ChatBot like
+        <strong><em>ChatGPT</em></strong> or <strong><em>Copilot</em></strong
+        >, so it can make mistakes.<br />
+        This is just made using a pre-trained GPT-3 model that can assist
+        students with their studies and other stuffs.</small
+      ><br />
+      <small
+        >Also the previous conversations can't be saved because it doesn't use
+        any database</small
+      >
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="main.js" type="module"></script>
+  </body>
+</html>
